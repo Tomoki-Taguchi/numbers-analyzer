@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25T03:59:04.762871",
+  "last_updated": "2026-12-26T03:57:43.116049",
   "game": "numbers3",
   "digits": 3,
-  "total_draws": 7143,
+  "total_draws": 7144,
   "draws": [
     {
       "round": 1,
@@ -64289,6 +64289,15 @@
         0,
         3,
         9
+      ]
+    },
+    {
+      "round": 7144,
+      "date": "2026-12-25",
+      "digits": [
+        5,
+        2,
+        6
       ]
     }
   ]
